@@ -96,11 +96,11 @@ Program, Türkçe ve İngilizce olmak üzere iki dil seçeneği sunar. Kullanıc
 ## 6️⃣ Reporting Issues / Hata Bildirme
 
 **EN**  
-- Use the [Bug Report template](../.github/ISSUE_TEMPLATE/bug_report.md) for any program issues.  
+- Use the [Bug Report template](../.github/ISSUE_TEMPLATE/bug-report---hata-raporu.md) for any program issues.  
 - Provide screenshots, environment info, and reproduction steps.
 
 **TR**  
-- Program ile ilgili sorunları [Hata Bildirim şablonu](../.github/ISSUE_TEMPLATE/bug_report.md) ile bildirin.  
+- Program ile ilgili sorunları [Hata Bildirim şablonu](../.github/ISSUE_TEMPLATE/bug-report---hata-raporu.md) ile bildirin.  
 - Ekran görüntüsü, ortam bilgisi ve hatanın tekrar edilme adımlarını ekleyin.
 
 ---
