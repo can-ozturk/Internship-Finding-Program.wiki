@@ -48,8 +48,8 @@ Burada kurulum talimatları, rehberler, katkı bilgileri ve daha fazlasını bul
 
 ## 4️⃣ Features / Özellikler
 
-### **EN**  
-🛠️ Project Workflow
+**EN**  
+Project Workflow
 The project begins with a student login system. After logging in, the student enters their criteria information, including:
 
 Fields of expertise
@@ -62,7 +62,9 @@ Companies can review the applications and either approve or reject them. Additio
 Language Options
 The program provides two language options: Turkish and English. Users can select their preferred language to use the program. The default language is Turkish.
 
-### **TR**  
+---
+
+**TR**  
 Proje, bir öğrenci giriş sistemi ile başlar. Öğrenci, giriş yaptıktan sonra kriter bilgilerini girer. Bu bilgiler şunları içerir:
 
 Bilgi sahibi olduğu alanlar
